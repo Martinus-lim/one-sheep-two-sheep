@@ -6,8 +6,8 @@
   ],
   "orientation": "any",
   "multiplayer": false,
-  "summary": "First release: guide sleepy sheep to the moon door with one button, and turn every fall into a path",
+  "summary": "Walls are clearer: yellow marks show where a sheep turns by itself, and a short note explains the U-turn arrow",
   "description": "Count sheep before you wake up. Sheep walk by themselves across islands in the night sky, and one tap turns them right. A sheep that falls becomes a cloud, and one caught in a bramble becomes a patch of wool, so the puzzle is where to lose them. Reach the moon door for a new island each time. No timer. Keyboard, mouse or touch. In Korean, English, Japanese and Chinese. Pastel art, yarn lettering and a lullaby are all made in code.",
   "serveDir": "/game",
-  "requestedAt": "2026-12-28T10:37:48Z"
+  "requestedAt": "2026-12-28T23:31:24Z"
 }
